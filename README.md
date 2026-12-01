@@ -27,6 +27,7 @@ Reference model graph from the supplied record.
 2. Give the power supply.
 3. By varying the input power supply, take the values of voltage (VE) and current (IE).
 4. Plot the graph between VE and IE.
+
 5. Find the intrinsic stand-off ratio from the graph.
 8. FORMULA
 VBB = 12 V
@@ -34,8 +35,14 @@ VP = VD + ηVBB
 Therefore, η = (VP − VD) / VBB
 Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
 9. OBSERVATION
+<img width="1600" height="848" alt="exp 6 ED" src="https://github.com/user-attachments/assets/83e52704-a373-4154-998e-7f59b8362334" />
 
 Simulation Results:
+<img width="1600" height="839" alt="exp 6 ED 2" src="https://github.com/user-attachments/assets/5ccc0d06-ef2b-417a-8760-61ee7912f9b7" />
+
+<img width="1600" height="839" alt="exp 6 simulation" src="https://github.com/user-attachments/assets/4b402bc6-e0a8-4ca6-8522-46fc097d06e7" />
+
+
 
 
 
